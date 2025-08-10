@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic 3D Quiz</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="whea.css">
+</head>
+<body>
+
+    <!-- Canvas for the animated background -->
+    <canvas id="background-canvas"></canvas>
+    
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" title="Toggle Theme">🌙</button>
+
+    <!-- 3D Scene Container with interactive tilt listener -->
+    <div class="scene" id="scene">
+        <div class="quiz-cube" id="quiz-cube">
+            
+            <!-- Face 1: Start Screen -->
+            <div class="cube__face cube__face--front is-visible" id="start-screen">
+                <h1 class="anim-item">3D Tech Quiz</h1>
+                <p class="anim-item">An interactive quiz experience.</p>
+                <div class="controls anim-item">
+                    <button id="start-btn" class="btn">Start Quiz</button>
+                </div>
+            </div>
+
+            <!-- Face 2: Question Screen -->
+            <div class="cube__face cube__face--top" id="question-screen">
+                <div id="progress-text" class="anim-item"></div>
+                <div id="question-container" class="anim-item">
+                    <div id="question-text">Question Text</div>
+                </div>
+                <div id="answer-buttons" class="btn-grid anim-item">
+                    <!-- JS Generated Buttons -->
+                </div>
+                <div class="controls anim-item">
+                    <button id="next-btn" class="btn hide">Next</button>
+                </div>
+            </div>
+
+            <!-- Face 3: Score Screen -->
+            <div class="cube__face cube__face--back" id="score-screen">
+                <h2 class="anim-item">Quiz Complete!</h2>
+                <p id="score-text" class="anim-item">Your Score: 0 / 0</p>
+                <div class="controls anim-item">
+                    <button id="restart-btn" class="btn">Play Again</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Link to the external JavaScript file (deferred) -->
+    <script src="whea.js" defer></script>
+</body>
+</html>
